@@ -1,0 +1,25 @@
+﻿  Source.cpp
+D:\CG GAME\Source.cpp(136,108): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(138,92): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(138,82): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(139,132): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,62): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,91): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,80): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,117): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,109): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,140): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,135): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(145,158): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(146,67): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(146,87): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(148,49): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(148,79): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(148,74): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(148,69): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(148,64): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\CG GAME\Source.cpp(149,46): warning C4305: 'argument': truncation from 'double' to 'float'
+glew32s.lib(glew.obj) : warning LNK4099: PDB 'glew32s.pdb' was not found with 'glew32s.lib(glew.obj)' or at 'D:\CG GAME\x64\Debug\glew32s.pdb'; linking object as if no debug info
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  CG GAME.vcxproj -> D:\CG GAME\x64\Debug\CG GAME.exe

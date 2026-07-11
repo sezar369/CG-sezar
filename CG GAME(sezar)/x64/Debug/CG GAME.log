@@ -1,0 +1,6 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (CG GAME(sezar)\x64\Debug\) contains files shared from another project (CG GAME.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Source.cpp
+glew32s.lib(glew.obj) : warning LNK4099: PDB 'glew32s.pdb' was not found with 'glew32s.lib(glew.obj)' or at 'D:\CG GAME\x64\Debug\glew32s.pdb'; linking object as if no debug info
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  CG GAME.vcxproj -> D:\CG GAME\x64\Debug\CG GAME(sezar).exe
